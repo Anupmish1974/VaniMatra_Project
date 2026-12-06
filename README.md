@@ -45,7 +45,7 @@
 ```bash
 cd demo && pip install -r requirements.txt && python app.py
 ```
-**डेमो वीडियो (आवाज़ के साथ):** https://youtu.be/oT5-pW_DGa8
+**डेमो वीडियो (आवाज़ के साथ):** https://youtu.be/NnN-D76DZqg
 
 **कैप्शन वाला वीडियो:** `demo/demo_video.mp4` (हिंदी कैप्शन के साथ, पहले बनाम बाद)।
 
