@@ -21,7 +21,7 @@
 - **रन की तारीख:** 06-12-2026। स्क्रीनशॉट `screenshots/` में हैं।
 
 ## 4. Before / After मूल्यांकन
-- **Adaption की अपनी रिपोर्ट/स्कोर:** `evaluation/adaption_report/` में स्क्रीनशॉट।
+- **Adaption की अपनी रिपोर्ट/स्कोर:** screenshots/ फ़ोल्डर में स्क्रीनशॉट। कारण यह है कि adaption_report/ फ़ोल्डर खाली था, इसलिए GitHub पर नहीं गया
 - **हमारा स्वचालित मापन:** `python evaluation/evaluate.py data/seed_dataset.jsonl data/improved_dataset_adaption.jsonl` → `evaluation/auto_metrics.md`
   (औसत शब्द, अंक/राशि वाले उत्तर, "अगला कदम" वाले उत्तर, संरचना, विनम्रता, देवनागरी अनुपात)
 - **Adaption Measure पेज:** जवाब की औसत लंबाई 18 → 349 शब्द (`screenshots/02` बनाम `screenshots/08`)।
